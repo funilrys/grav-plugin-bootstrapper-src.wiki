@@ -62,7 +62,7 @@ So we get `base.scss`:
 
 Finally we can edit the file `src/sass/_variables.scss` which is gonna be used when we build bootstrap because we declare it with `@import "variables";`
 
-## Generate Bootstap files
+## Generate Bootstrap files
 
 To generate simply execute the following under the `src/sass/` directory
 
