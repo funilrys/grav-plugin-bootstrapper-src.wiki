@@ -8,7 +8,7 @@
 **Be sure that you execute the following before trying to do anything.**
 
 *Assuming you're on the `user/plugins/bootstrapper/` directory.*
-```
+``` bash
 cd src/sass
 npm install
 bower install
