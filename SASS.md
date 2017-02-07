@@ -7,7 +7,7 @@
 ## Installing dependencies
 **Be sure that you execute the following before trying to do anything.**
 
-*Assuming you're on the `user/plugins/bootstrapper/` directory.*
+*Assuming we're on the `user/plugins/bootstrapper/` directory.*
 ``` bash
 cd src/sass
 npm install
@@ -16,27 +16,25 @@ bower install
 
 ## Edition
 
-### Structure
-
-#### File used to build `bootstrap.css` and `bootstrap-theme.css`
+### File used to build `bootstrap.css` and `bootstrap-theme.css`
 
 By defaut the [**Bootstraper Plugin**](https://github.com/getgrav/grav-plugin-bootstrapper) is delivered with `bootstrap.css` and `bootstrap-theme.css` which are located in the `css` directory.
 
 We're doing the same with our basic files `base.scss` and `theme.scss`.
-#### Important
+####  Important
 * **`base.scss` is used to generate `bootstrap.css`**
 * **`theme.scss` is used to generate `bootstrap-theme.css`**
 
-#### Bootstrap original files
+### Bootstrap original files
 You can find bootstrap original files under 
 ```
 /srs/sass/bower_components/bootstrap-sass/assets/stylesheets/bootstrap/
 ```
 
 ## Full Exemple of usage
-#### What I want to do ?
+### What I want to do ?
 I want to change the defaut font size of body. 
-#### Where can I do that ?
+### Where can I do that ?
 
 The bootstrap variable for that is `$font-size-base` and is located under :
 
